@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Johanes Andika — web developer</title>
+    <meta
+      name="description"
+      content="Johanes Andika, web developer in Lampung, Indonesia. Next.js, TypeScript and Prisma products with tests, CI and a Lighthouse score you can check yourself."
+    />
+    <meta name="theme-color" content="#0A0A0A" />
+    <meta property="og:title" content="Johanes Andika — web developer" />
+    <meta
+      property="og:description"
+      content="Next.js, TypeScript and Prisma. Shipped with tests and CI, not promises."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500&family=Silkscreen:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="site-head wrap">
+      <a class="logo" href="#top" aria-label="Johanes Andika, home">JA</a>
+      <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu">
+        <span class="menu-word">Menu</span>
+        <span class="menu-lines" aria-hidden="true"><i></i><i></i></span>
+      </button>
+    </header>
+
+    <nav class="menu" id="menu" hidden>
+      <ul>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="https://github.com/J-Andika" rel="me noopener" target="_blank">GitHub</a></li>
+      </ul>
+      <p class="menu-foot">Lampung, Indonesia · WIB (UTC+7)</p>
+    </nav>
+
+    <main id="main">
+      <section class="hero wrap" id="top">
+        <div class="hero-copy">
+          <h1><span>Building</span><span>fast, clear</span><span>web apps</span></h1>
+          <p class="lede">
+            I'm Johanes Andika, a web developer in Natar, Lampung. I build with Next.js,
+            TypeScript and Prisma, and I ship with the parts nobody screenshots: migrations
+            that run, tests in CI, and a deploy that stays up.
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="#work">See my work <span class="arw" aria-hidden="true">↗</span></a>
+            <a class="btn btn-ghost" id="cv-link" hidden href="/cv.pdf" download>
+              Download CV <span class="arw" aria-hidden="true">↓</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 520 480" role="presentation" focusable="false">
+            <defs>
+              <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#fff" stop-opacity="0.18" />
+                <stop offset="1" stop-color="#fff" stop-opacity="0.02" />
+              </linearGradient>
+              <radialGradient id="glow">
+                <stop offset="0" stop-color="#fff" stop-opacity="0.09" />
+                <stop offset="1" stop-color="#fff" stop-opacity="0" />
+              </radialGradient>
+              <linearGradient id="solid" x1="0" y1="0" x2="0.6" y2="1">
+                <stop offset="0" stop-color="#fff" />
+                <stop offset="1" stop-color="#cfcfcf" />
+              </linearGradient>
+            </defs>
+
+            <ellipse cx="262" cy="252" rx="248" ry="216" fill="url(#glow)" />
+
+            <g class="float-a" stroke="#fff" stroke-opacity="0.62" fill="none" stroke-width="1">
+              <path d="M150 240 210 275 150 310 90 275Z" />
+              <path d="M90 275v70l60 35 60-35v-70" />
+              <path d="M150 310v70" />
+            </g>
+
+            <g class="float-b">
+              <path
+                d="M270 112 382 190 342 332 198 332 158 190Z"
+                fill="url(#glass)"
+                stroke="#fff"
+                stroke-opacity="0.55"
+                stroke-width="1.2"
+              />
+              <path d="M270 112v220M158 190l112 60 112-60" stroke="#fff" stroke-opacity="0.22" fill="none" />
+            </g>
+
+            <g class="float-c">
+              <path d="M396 254 436 277 396 300 356 277Z" fill="url(#solid)" />
+              <path d="M356 277v42l40 23 40-23v-42" fill="#e8e8e8" />
+              <path d="M396 300v42" stroke="#0a0a0a" stroke-opacity="0.25" />
+            </g>
+
+            <g fill="#fff">
+              <circle cx="196" cy="148" r="8" fill-opacity="0.45" />
+              <circle cx="414" cy="176" r="5" fill-opacity="0.32" />
+              <circle cx="334" cy="398" r="6.5" fill-opacity="0.28" />
+              <circle cx="116" cy="212" r="4" fill-opacity="0.4" />
+              <circle cx="456" cy="352" r="3.5" fill-opacity="0.25" />
+            </g>
+          </svg>
+        </div>
+      </section>
+
+      <section class="feature" id="work" aria-labelledby="work-h">
+        <div class="wrap feature-grid">
+          <p class="rail">Selected work</p>
+
+          <figure class="feature-art" aria-hidden="true">
+            <svg viewBox="0 0 520 400" role="presentation" focusable="false">
+              <rect x="0.5" y="0.5" width="519" height="399" fill="none" stroke="#fff" stroke-opacity="0.18" />
+              <path d="M0 44h520" stroke="#fff" stroke-opacity="0.18" />
+              <g fill="#fff" fill-opacity="0.55">
+                <circle cx="26" cy="22" r="3.5" />
+                <circle cx="42" cy="22" r="3.5" />
+                <circle cx="58" cy="22" r="3.5" />
+              </g>
+              <rect x="90" y="13" width="340" height="18" fill="none" stroke="#fff" stroke-opacity="0.16" />
+              <g stroke="#fff" stroke-opacity="0.26" fill="none">
+                <rect x="40" y="84" width="200" height="132" />
+                <rect x="268" y="84" width="212" height="60" />
+                <rect x="268" y="156" width="212" height="60" />
+                <rect x="40" y="240" width="440" height="1" />
+                <rect x="40" y="268" width="120" height="76" />
+                <rect x="184" y="268" width="120" height="76" />
+                <rect x="328" y="268" width="152" height="76" />
+              </g>
+              <rect x="40" y="84" width="200" height="132" fill="#fff" fill-opacity="0.07" />
+              <rect x="60" y="196" width="88" height="14" fill="#fff" fill-opacity="0.5" />
+            </svg>
+          </figure>
+
+          <div class="feature-body">
+            <h2 id="work-h">Lumina Commerce</h2>
+            <dl class="specs">
+              <div>
+                <dt>Stack</dt>
+                <dd>Next.js 16, TypeScript, Tailwind 4, Prisma 7, SQLite</dd>
+              </div>
+              <div>
+                <dt>Type</dt>
+                <dd>Headless storefront with a Stripe test checkout</dd>
+              </div>
+              <div>
+                <dt>Proof</dt>
+                <dd>173 unit and 20 end-to-end tests in CI, OWASP Top 10 checked, Lighthouse 99–100</dd>
+              </div>
+              <div>
+                <dt>Live on</dt>
+                <dd>Ubuntu VPS behind Caddy with automatic TLS, nightly backups and a health check</dd>
+              </div>
+            </dl>
+            <div class="feature-actions">
+              <a class="btn btn-solid" href="https://95-111-212-87.sslip.io" target="_blank" rel="noopener">
+                Open the store <span class="arw" aria-hidden="true">↗</span>
+              </a>
+              <a class="link-underline" href="https://github.com/J-Andika/lumina-commerce" target="_blank" rel="noopener">
+                Source code
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="wrap"><hr class="divider" /></div>
+
+      <section class="projects wrap" aria-label="Other projects">
+        <article class="proj">
+          <h3>Ingat Servis Motor</h3>
+          <p>
+            An Android app that remembers the next service date for a Honda motorcycle, logs
+            every visit and reminds the owner before the interval runs out. Built solo as my
+            thesis, from schema design to release APK.
+          </p>
+          <ul class="tags">
+            <li>Kotlin</li>
+            <li>Firebase</li>
+            <li>Android</li>
+          </ul>
+          <a class="link-underline" href="https://github.com/J-Andika/ingatservismotor" target="_blank" rel="noopener">
+            Source code
+          </a>
+        </article>
+
+        <article class="proj">
+          <h3>Expense &amp; Budget Visualizer</h3>
+          <p>
+            A single page that turns a month of spending into something you can read at a
+            glance. No framework and no dependencies, so it opens instantly on a phone with a
+            weak connection.
+          </p>
+          <ul class="tags">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Vanilla JS</li>
+          </ul>
+          <a
+            class="link-underline"
+            href="https://github.com/J-Andika/CodingCamp-9November26-johanesAndika"
+            target="_blank"
+            rel="noopener"
+          >
+            Source code
+          </a>
+        </article>
+      </section>
+
+      <div class="wrap"><hr class="divider" /></div>
+
+      <section class="about wrap" id="about">
+        <div class="about-mark" aria-hidden="true">
+          <svg viewBox="0 0 220 220" role="presentation" focusable="false">
+            <g stroke="#fff" stroke-opacity="0.55" fill="none" stroke-width="1.2">
+              <circle cx="110" cy="48" r="20" />
+              <circle cx="58" cy="128" r="20" />
+              <circle cx="162" cy="128" r="20" />
+              <circle cx="110" cy="176" r="14" />
+              <path d="M104 66 68 111M116 66l32 45M72 141l29 25M148 141l-29 25" />
+            </g>
+            <circle cx="110" cy="48" r="4.5" fill="#fff" />
+          </svg>
+        </div>
+
+        <div class="about-copy">
+          <h2>Why and how?</h2>
+          <p>
+            I'm a web developer and a student at IIB Darmajaya. Everything I publish has a
+            price attached: a test suite, a CI run and a URL I can point at. If a project
+            can't show all three, it stays private until it can.
+          </p>
+          <p>
+            That habit came from shipping Lumina Commerce end to end: schema, checkout, deploy,
+            monitoring and a backup job that actually restores. Now I'm looking for a team where
+            that standard is normal.
+          </p>
+          <p>
+            <a class="link-underline" href="https://www.linkedin.com/in/johanes-andika" target="_blank" rel="noopener">
+              More on LinkedIn
+            </a>
+          </p>
+        </div>
+      </section>
+
+      <section class="wrap" aria-label="At a glance">
+        <dl class="stats">
+          <div class="stat">
+            <dt>193</dt>
+            <dd>Automated tests in Lumina Commerce</dd>
+          </div>
+          <div class="stat">
+            <dt>99–100</dt>
+            <dd>Lighthouse on the live storefront</dd>
+          </div>
+          <div class="stat">
+            <dt>3</dt>
+            <dd>Apps shipped end to end</dd>
+          </div>
+          <div class="stat">
+            <dt>4</dt>
+            <dd>Public repositories on GitHub</dd>
+          </div>
+        </dl>
+      </section>
+    </main>
+
+    <footer class="wrap" id="contact">
+      <nav>
+        <ul>
+          <li><a href="https://github.com/J-Andika" target="_blank" rel="me noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/johanes-andika" target="_blank" rel="me noopener">LinkedIn</a></li>
+        </ul>
+      </nav>
+      <p class="copyright">© <span id="year">2026</span> Johanes Andika</p>
+      <nav class="footer-end">
+        <ul>
+          <li><a href="#top">Back to top</a></li>
+          <li><a href="#work">Work</a></li>
+        </ul>
+      </nav>
+    </footer>
+  </body>
+</html>
