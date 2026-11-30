@@ -497,6 +497,12 @@ h2::after {
   text-transform: uppercase;
 }
 
+.proj-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
 /* ---------- about ---------- */
 
 .about {
