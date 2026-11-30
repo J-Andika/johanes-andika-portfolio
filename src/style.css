@@ -255,6 +255,57 @@ h1 span {
   display: block;
 }
 
+.portrait {
+  margin: 0;
+  border: 1px solid var(--hair);
+}
+
+.portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 50% 24%;
+  filter: grayscale(1) contrast(1.06);
+  transition: filter 0.45s ease;
+}
+
+.portrait:hover img,
+.portrait:focus-within img {
+  filter: grayscale(0) contrast(1.02);
+}
+
+.feature-art img,
+.shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top center;
+  border: 1px solid var(--hair);
+  background: #111;
+}
+
+figure figcaption {
+  margin-top: 10px;
+  color: var(--mute);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.shot {
+  margin: 0 0 20px;
+}
+
+.shot .phone {
+  display: block;
+  width: 106px;
+  height: auto;
+}
+
 .float-a,
 .float-b,
 .float-c,
